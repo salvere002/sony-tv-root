@@ -1,0 +1,9 @@
+Copyright (c) 2026, for research on hardware owned by the repository owner.
+
+Target device: Sony BRAVIA XR-65X90K (MT5895, Android 12), kernel 4.19.260-ab682461.
+
+Permission is granted to use, copy, modify and study this software for
+non-commercial security research on devices you own. This software is
+provided "as is", without warranty of any kind. A failed attempt can
+crash or reboot the target device; using it may reduce the security of
+the device while the temporary root session is active.
